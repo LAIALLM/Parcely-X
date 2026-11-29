@@ -111,5 +111,13 @@
         "status": "posted",
         "tweet": "28 million packages handled daily by $UPS in \ud83c\uddfa\ud83c\uddf8 United States network.",
         "type": "infrastructure"
+    },
+    {
+        "link": null,
+        "date": "2026-11-29",
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 New York traffic from delivery vans doubled since 2023 to 2026 while total vehicle numbers rose only 10%.",
+        "type": "statistical",
+        "category": "urban traffic growth caused by delivery vans in dense cities"
     }
 ]
