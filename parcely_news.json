@@ -50,5 +50,13 @@
         "status": "posted",
         "tweet": "\ud83c\uddfa\ud83c\uddf8 UPS automated hubs process 24 million packages daily.\n$UPS",
         "type": "infrastructure"
+    },
+    {
+        "link": null,
+        "date": "2026-12-08",
+        "status": "posted",
+        "tweet": "By 2026, smart systems will equip 35% of new residential and office buildings in \ud83c\uddfa\ud83c\uddf8 United States, adding 2 million units that year.",
+        "type": "statistical",
+        "category": "growth of smart residential and office buildings"
     }
 ]
