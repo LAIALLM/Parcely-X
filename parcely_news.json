@@ -44,5 +44,13 @@
         "tweet": "2026 failed first-attempt rates for online orders:\n\n1. \ud83c\uddee\ud83c\uddf3 Mumbai 41%\n2. \ud83c\udde8\ud83c\uddf3 Beijing 39%\n3. \ud83c\udde7\ud83c\uddf7 S\u00e3o Paulo 37%\n4. \ud83c\uddfa\ud83c\uddf8 New York 36%\n5. \ud83c\uddf2\ud83c\uddfd Mexico City 35%",
         "type": "statistical",
         "category": "failed first-attempt deliveries in global e-commerce"
+    },
+    {
+        "link": null,
+        "date": "2026-12-14",
+        "status": "posted",
+        "tweet": "In 2026, first-attempt deliveries fail for 22% of \ud83c\uddfa\ud83c\uddf8 US e-commerce orders.\n\n\ud83c\uddef\ud83c\uddf5 Japan sees just 8% fail.",
+        "type": "statistical",
+        "category": "failed first-attempt deliveries in global e-commerce"
     }
 ]
