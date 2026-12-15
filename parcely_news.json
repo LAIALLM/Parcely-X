@@ -52,5 +52,12 @@
         "tweet": "In 2026, first-attempt deliveries fail for 22% of \ud83c\uddfa\ud83c\uddf8 US e-commerce orders.\n\n\ud83c\uddef\ud83c\uddf5 Japan sees just 8% fail.",
         "type": "statistical",
         "category": "failed first-attempt deliveries in global e-commerce"
+    },
+    {
+        "link": null,
+        "date": "2026-12-15",
+        "status": "posted",
+        "tweet": "FedEx averaged 15.7 million daily shipments at its \ud83c\uddfa\ud83c\uddf8 Memphis hub in 2025.",
+        "type": "infrastructure"
     }
 ]
