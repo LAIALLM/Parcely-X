@@ -1,14 +1,6 @@
 [
     {
         "link": null,
-        "date": "2026-12-07",
-        "status": "posted",
-        "tweet": "2026 e-commerce packaging waste leaders (million tons)\n\n1. \ud83c\udde8\ud83c\uddf3 China\n2. \ud83c\uddfa\ud83c\uddf8 United States\n3. \ud83c\uddee\ud83c\uddf3 India\n4. \ud83c\udde9\ud83c\uddea Germany\n5. \ud83c\uddef\ud83c\uddf5 Japan",
-        "type": "statistical",
-        "category": "packaging waste from e-commerce deliveries worldwide"
-    },
-    {
-        "link": null,
         "date": "2026-12-08",
         "status": "posted",
         "tweet": "\ud83c\uddfa\ud83c\uddf8 UPS automated hubs process 24 million packages daily.\n$UPS",
@@ -43,6 +35,13 @@
         "date": "2026-12-15",
         "status": "posted",
         "tweet": "FedEx averaged 15.7 million daily shipments at its \ud83c\uddfa\ud83c\uddf8 Memphis hub in 2025.",
+        "type": "infrastructure"
+    },
+    {
+        "link": null,
+        "date": "2026-12-17",
+        "status": "posted",
+        "tweet": "PrimeLogistics: 4.2 million m\u00b2 warehouse capacity in \ud83c\udde8\ud83c\uddf3 China.",
         "type": "infrastructure"
     }
 ]
