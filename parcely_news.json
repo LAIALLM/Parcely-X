@@ -96,5 +96,12 @@
         "score": 3,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": null,
+        "date": "2026-12-18",
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 United States logistics operator expanded warehouse infrastructure to 52 million square feet.",
+        "type": "infrastructure"
     }
 ]
