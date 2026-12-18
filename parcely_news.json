@@ -66,5 +66,35 @@
         "score": 6,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOVBoVEJoV0ZCOC1QMFhoby05VUIwUUpNNTMySjQtb3Q3QlFRUTkwd2U4eXMtMTRGXzU0bzAtY2xVSnNDNjJKMWtpaDdCUVdnNXY2NVNHUWdicU9PaVY2c2NMNWttQjZXczlOTkJYeUllZkZCSXZmaHlzei1DMXI1Zk9nUDJETlFWTGVpVGdsSWpZT2pRWl9vM1lWeWJJQ3FYTWZ4MDE3eC0?oc=5",
+        "date": "2026-12-18",
+        "title": "Boston Dynamics and Veho Partner for Logistics Robotics - Supply Chain Digital",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOVBoVEJoV0ZCOC1QMFhoby05VUIwUUpNNTMySjQtb3Q3QlFRUTkwd2U4eXMtMTRGXzU0bzAtY2xVSnNDNjJKMWtpaDdCUVdnNXY2NVNHUWdicU9PaVY2c2NMNWttQjZXczlOTkJYeUllZkZCSXZmaHlzei1DMXI1Zk9nUDJETlFWTGVpVGdsSWpZT2pRWl9vM1lWeWJJQ3FYTWZ4MDE3eC0?oc=5\" target=\"_blank\">Boston Dynamics and Veho Partner for Logistics Robotics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Supply Chain Digital</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://postandparcel.info/163580/news/e-commerce/omniva-at-an-important-stage-in-its-development/",
+        "date": "2026-12-18",
+        "title": "Omniva \u201cat an important stage in its development\u201d",
+        "summary": "The Supervisory Board of Omniva, the international logistics and technology group owned by the Estonian state, today appointed Tarmo Tael as the company\u2019s new Chairman of the Management Board and CEO.",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter/",
+        "date": "2026-12-18",
+        "title": "Schmidt bags Freja\u2019s better-margin network to make K+N Road matter",
+        "summary": "<p>Kuehne + Nagel\u2019s purchase of Freja, a Danish road freight group with Sfr715m of revenue, adds a business with clearly better margins than its own road unit, and arrives while its largest rival\u2019s European road business is still recovering from integration problems. The price was not disclosed, but Freja\u2019s published accounts and comparable valuations suggest a hefty price tag \u2013 and K+N, which can borrow at about 1%, expects it ...</p>\n<p>The post <a href=\"https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter/\">Schmidt bags Freja&#8217;s better-margin network to make K+N Road matter</a> appeared first on <a href=\"https://theloadstar.com\">The Loadstar</a>.</p>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
     }
 ]
