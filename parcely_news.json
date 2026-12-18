@@ -1,21 +1,6 @@
 [
     {
         "link": null,
-        "date": "2026-12-08",
-        "status": "posted",
-        "tweet": "\ud83c\uddfa\ud83c\uddf8 UPS automated hubs process 24 million packages daily.\n$UPS",
-        "type": "infrastructure"
-    },
-    {
-        "link": null,
-        "date": "2026-12-08",
-        "status": "posted",
-        "tweet": "By 2026, smart systems will equip 35% of new residential and office buildings in \ud83c\uddfa\ud83c\uddf8 United States, adding 2 million units that year.",
-        "type": "statistical",
-        "category": "growth of smart residential and office buildings"
-    },
-    {
-        "link": null,
         "date": "2026-12-13",
         "status": "posted",
         "tweet": "2026 failed first-attempt rates for online orders:\n\n1. \ud83c\uddee\ud83c\uddf3 Mumbai 41%\n2. \ud83c\udde8\ud83c\uddf3 Beijing 39%\n3. \ud83c\udde7\ud83c\uddf7 S\u00e3o Paulo 37%\n4. \ud83c\uddfa\ud83c\uddf8 New York 36%\n5. \ud83c\uddf2\ud83c\uddfd Mexico City 35%",
@@ -51,5 +36,35 @@
         "tweet": "2026 last-mile costs per parcel in USD\n\n1. \ud83c\uddfa\ud83c\uddf8 San Francisco 9.50\n2. \ud83c\uddfa\ud83c\uddf8 New York 8.90\n3. \ud83c\udde6\ud83c\uddfa Sydney 8.40\n4. \ud83c\uddec\ud83c\udde7 London 7.90\n5. \ud83c\uddeb\ud83c\uddf7 Paris 7.60",
         "type": "statistical",
         "category": "last-mile delivery costs per parcel in large metros"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOakd6eU1nWGlNTV9qbzdTc0QwSFhvRkNiejhsNms2eDJSWEtwNmNZMVZZdVNwemNlNmxtZGF1WHh1R19RbjNZS3o1VU1sQ3RRb3RhTk5LXzU1U013TWtXVlBuZEZ6WjdMMlZmeFJnamdTYXFKcVdUVlBrQUczT2ZVMWRNc25QS2w3VS1PdVVmS0NYUTBpRnQ4UVZCcDlydzB4R05wMmI4cUY0SWtNQ0RydXYtWHA3ZVM3X0RWSGR3?oc=5",
+        "date": "2026-12-18",
+        "title": "Best international shipping partners for UK e-commerce brands in 2027 - Retail Technology Innovation Hub",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOakd6eU1nWGlNTV9qbzdTc0QwSFhvRkNiejhsNms2eDJSWEtwNmNZMVZZdVNwemNlNmxtZGF1WHh1R19RbjNZS3o1VU1sQ3RRb3RhTk5LXzU1U013TWtXVlBuZEZ6WjdMMlZmeFJnamdTYXFKcVdUVlBrQUczT2ZVMWRNc25QS2w3VS1PdVVmS0NYUTBpRnQ4UVZCcDlydzB4R05wMmI4cUY0SWtNQ0RydXYtWHA3ZVM3X0RWSGR3?oc=5\" target=\"_blank\">Best international shipping partners for UK e-commerce brands in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Retail Technology Innovation Hub</font>",
+        "similarity_excluded": "No",
+        "score": 5,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd29aV0JGeGE2M3RNX0NUbUxzTkdwWGw5RVUzNGdCcWp1M1V3V1o2TW9aTlBYVGtucVNXaGxXTkZadTVNeVVmeF9IMzNDeEp2UzR4SEZMMXN4S3ZrTmlxREVCOHlZenRwOFcwNGp1VVRNcUtIQm9GTTFycGhMc1I0dFFDTTRaUGFtam52Q1hmZlBJNFd1TUZkYi10TmtkRlhNN1VZeG5CNU5ZbEQzU3pRMnFfVGV3THR1eXJRTWMxcGNwZy1DQUpTMklxR2ZUalZLSF9rVS1NTG0?oc=5",
+        "date": "2026-12-18",
+        "title": "IShowSpeed\u2019s new brand Balun connects with quick commerce firm Gopuff as it makes US debut - Retail Technology Innovation Hub",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd29aV0JGeGE2M3RNX0NUbUxzTkdwWGw5RVUzNGdCcWp1M1V3V1o2TW9aTlBYVGtucVNXaGxXTkZadTVNeVVmeF9IMzNDeEp2UzR4SEZMMXN4S3ZrTmlxREVCOHlZenRwOFcwNGp1VVRNcUtIQm9GTTFycGhMc1I0dFFDTTRaUGFtam52Q1hmZlBJNFd1TUZkYi10TmtkRlhNN1VZeG5CNU5ZbEQzU3pRMnFfVGV3THR1eXJRTWMxcGNwZy1DQUpTMklxR2ZUalZLSF9rVS1NTG0?oc=5\" target=\"_blank\">IShowSpeed\u2019s new brand Balun connects with quick commerce firm Gopuff as it makes US debut</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Retail Technology Innovation Hub</font>",
+        "similarity_excluded": "No",
+        "score": 4,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORF9Oa01EREI1RXhMYlNaaDRqMnpKUE12UDlMaGN5UjQwVFFkUm9VQ3FnU2YyNFVlWnQ3Y0p2NlRJRHFjOFNVNVc4MU9rY0ZsM1oxekdNdkRscmszZXNzZ3VRUzRiYzlReDZyQWZWRU1wVnZFN3pRb2FGczhCeHRsUGJwajBreTNUVHFNdmxpdXlaN3RjS2pLSHVEeG5xMnhwUWI5NTdZME5DMnJ4WWwySVpQdlRXWU15YjVhU3RQR0hOTUNVdEJlcE9DbVJWS0h4cGptMEcwdw?oc=5",
+        "date": "2026-12-18",
+        "title": "Same-day delivery firm Gophr flags the day in which the UK hits 'peak Christmas panic' - Retail Technology Innovation Hub",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxORF9Oa01EREI1RXhMYlNaaDRqMnpKUE12UDlMaGN5UjQwVFFkUm9VQ3FnU2YyNFVlWnQ3Y0p2NlRJRHFjOFNVNVc4MU9rY0ZsM1oxekdNdkRscmszZXNzZ3VRUzRiYzlReDZyQWZWRU1wVnZFN3pRb2FGczhCeHRsUGJwajBreTNUVHFNdmxpdXlaN3RjS2pLSHVEeG5xMnhwUWI5NTdZME5DMnJ4WWwySVpQdlRXWU15YjVhU3RQR0hOTUNVdEJlcE9DbVJWS0h4cGptMEcwdw?oc=5\" target=\"_blank\">Same-day delivery firm Gophr flags the day in which the UK hits 'peak Christmas panic'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Retail Technology Innovation Hub</font>",
+        "similarity_excluded": "No",
+        "score": 6,
+        "status": "processed",
+        "tweet": null
     }
 ]
