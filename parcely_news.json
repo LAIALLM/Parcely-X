@@ -136,5 +136,12 @@
         "score": 8,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": null,
+        "date": "2026-12-20",
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 United States network of Apex Logistics moves 12.5 million tons of freight annually.",
+        "type": "infrastructure"
     }
 ]
