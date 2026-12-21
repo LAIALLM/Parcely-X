@@ -143,5 +143,15 @@
         "status": "posted",
         "tweet": "\ud83c\uddfa\ud83c\uddf8 United States network of Apex Logistics moves 12.5 million tons of freight annually.",
         "type": "infrastructure"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUWw2MDBJdVJnLTVxUkhvSXZJMlBQRmxxdEJuVGpkZUFLY084UkF0QW5acW54MFo2MkdDV3hRMkZDS1h0UXBicGIzR3gxY21KNVFGdVI0ZkhQa1hyVnRFRklfbzhlME9vLUp1VWVwbExaWGxBdDlONjVHTWFjRHJFT3UxTGpEUEhGalhvMFhZamF0NGpzVFlHOXZObnBGakFUT3ZicUVSamRFNmJzXzM5cml5SHE?oc=5",
+        "date": "2026-12-21",
+        "title": "How E-Commerce Is Rewriting the Economics of Transportation Management - Logistics Viewpoints",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOUWw2MDBJdVJnLTVxUkhvSXZJMlBQRmxxdEJuVGpkZUFLY084UkF0QW5acW54MFo2MkdDV3hRMkZDS1h0UXBicGIzR3gxY21KNVFGdVI0ZkhQa1hyVnRFRklfbzhlME9vLUp1VWVwbExaWGxBdDlONjVHTWFjRHJFT3UxTGpEUEhGalhvMFhZamF0NGpzVFlHOXZObnBGakFUT3ZicUVSamRFNmJzXzM5cml5SHE?oc=5\" target=\"_blank\">How E-Commerce Is Rewriting the Economics of Transportation Management</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Logistics Viewpoints</font>",
+        "similarity_excluded": "No",
+        "score": 6,
+        "status": "processed",
+        "tweet": null
     }
 ]
