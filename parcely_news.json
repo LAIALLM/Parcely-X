@@ -153,5 +153,13 @@
         "score": 6,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": null,
+        "date": "2026-12-22",
+        "status": "posted",
+        "tweet": "31% of global e-commerce deliveries fail on first attempt in 2026.\n\nThe figure drives 55 billion dollars in extra logistics spending.",
+        "type": "statistical",
+        "category": "failed first-attempt deliveries in global e-commerce"
     }
 ]
