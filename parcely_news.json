@@ -183,5 +183,13 @@
         "tweet": "48% of \ud83c\uddfa\ud83c\uddf8 United States commercial buildings use smart access systems in 2026\n19% in \ud83c\uddea\ud83c\uddfa Europe",
         "type": "statistical",
         "category": "adoption of smart access systems for buildings"
+    },
+    {
+        "link": null,
+        "date": "2026-12-24",
+        "status": "posted",
+        "tweet": "E-commerce deliveries worldwide produce 25 million tons of packaging waste in 2026.",
+        "type": "statistical",
+        "category": "packaging waste from e-commerce deliveries worldwide"
     }
 ]
