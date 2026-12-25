@@ -184,5 +184,15 @@
         "tweet": "E-commerce deliveries worldwide produce 25 million tons of packaging waste in 2026.",
         "type": "statistical",
         "category": "packaging waste from e-commerce deliveries worldwide"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEpLcTVLczhTQkxjNFI3MWdEaEhMdkwtbDFNZjJ4eEUxX2E5T2pseEtiYkcxRFk0QTJvdDI0Q0Vpb1BnM2NoQ19yODBrZHE3dWRNOWNmcElJa01oV0dFcHpmd2xmNFZIYzNMSnhuaThiQWFWejNmMWpKVGlTbTN6UExlTXFaU2JqVWlWamtIZ3BWN1VZT21UNnBGbDlEMDZrb0RyaVFHNUVMVEU5YXdjRHNKVFRBRFI1Wnp1Tw?oc=5",
+        "date": "2026-12-25",
+        "title": "Cart.com's Fixed-Rate Parcel Shipping Service - Supply & Demand Chain Executive",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOMEpLcTVLczhTQkxjNFI3MWdEaEhMdkwtbDFNZjJ4eEUxX2E5T2pseEtiYkcxRFk0QTJvdDI0Q0Vpb1BnM2NoQ19yODBrZHE3dWRNOWNmcElJa01oV0dFcHpmd2xmNFZIYzNMSnhuaThiQWFWejNmMWpKVGlTbTN6UExlTXFaU2JqVWlWamtIZ3BWN1VZT21UNnBGbDlEMDZrb0RyaVFHNUVMVEU5YXdjRHNKVFRBRFI1Wnp1Tw?oc=5\" target=\"_blank\">Cart.com's Fixed-Rate Parcel Shipping Service</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Supply & Demand Chain Executive</font>",
+        "similarity_excluded": "No",
+        "score": 6,
+        "status": "processed",
+        "tweet": null
     }
 ]
