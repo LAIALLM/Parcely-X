@@ -84,5 +84,12 @@
         "tweet": "By 2026 e-bikes and EVs handle 65 percent of deliveries in \ud83c\uddf3\ud83c\uddf1 Amsterdam.\nThis share reaches only 40 percent in \ud83c\uddfa\ud83c\uddf8 New York.",
         "type": "statistical",
         "category": "EV and micro-mobility delivery fleets in cities"
+    },
+    {
+        "link": null,
+        "date": "2027-01-01",
+        "status": "posted",
+        "tweet": "LogiCorp moves 850000 containers monthly at \ud83c\uddfa\ud83c\uddf8 Los Angeles terminal.",
+        "type": "infrastructure"
     }
 ]
